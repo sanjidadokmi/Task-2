@@ -1,0 +1,13 @@
+{
+  "name": "task-2",
+  "private": true,
+  "scripts": {
+  "dev": "concurrently \"npm run dev --prefix bookbazar\" \"npm run dev --prefix foodexpress\" \"npm run dev --prefix techhubbd\""
+},
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  },
+  "dependencies": {
+    "vite": "^7.1.7"
+  }
+}
